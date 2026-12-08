@@ -1,7 +1,7 @@
 {
   "ok": true,
   "schema": "sis_github_mirror_status_v2",
-  "synced_at": "2026-12-08T00:36:37.867640+00:00",
+  "synced_at": "2026-12-08T11:13:11.165888+00:00",
   "source": "https://k-bizpost.myds.me/sis/index.json",
   "source_count": 9,
   "mirrored_count": 9,
