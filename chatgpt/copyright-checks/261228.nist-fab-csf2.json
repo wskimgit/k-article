@@ -70,7 +70,7 @@
   "independent_writing_check": "PASS — 원문 번역·재배열 대신 사실 메모 기반의 독립적인 한국어 기사; 현장 사례는 해석으로 구분",
   "article_style_status": "PASS",
   "article_copyright_status": "PASS",
-  "image_copyright_status": "PASS (생성 장면 검토 범위; 미게시)",
+  "image_copyright_status": "PASS (생성 장면 및 최종 JPEG 확인 범위, 법적 보증 아님)",
   "image": {
     "generated": true,
     "generation_count": 1,
@@ -100,28 +100,30 @@
         "bytes": 29276
       }
     ],
-    "publication_status": "EXCLUDED_TECHNICAL_FORMAT",
-    "reason": "12KB 이내 목표 미충족, 허용된 1차·압축·해상도 fallback 모두 소진. 재생성·우회 저장 금지.",
-    "path": null,
-    "blob_sha": null
+    "publication_status": "APPROVED_ONE_TIME_SIZE_EXCEPTION",
+    "reason": "기존 29,276바이트 JPEG: 최초 12KB 기준 미충족으로 보류했으나 사용자 2026-12-28 19:42 KST 후속 요청에 따라 이 기사에만 예외 적용. 이미지 자체는 재생성하지 않고 원본 SHA, 960x540, 완전한 JPEG 디코딩, 고지 식별을 확인함. 일반 지시문은 변경하지 않음.",
+    "path": "261228.AutoGen.NIST, 반도체 공장 보안 가이드 개정안 공개…장비부터 IT까지 연계.v1.jpg",
+    "blob_sha": "91e43d1617b4beee3ec577cf0e65349f48ef6df9"
   },
   "article_path": "261228.AutoGen.NIST, 반도체 공장 보안 가이드 개정안 공개…장비부터 IT까지 연계.txt",
-  "article_blob_sha": "96edf507e92701d89e88b7e1bc7cbae05182fc01",
-  "image_path": null,
-  "image_blob_sha": null,
+  "article_blob_sha": "f687b84afd4f14022e7b1bfaf3776665a6d655cb",
+  "image_path": "261228.AutoGen.NIST, 반도체 공장 보안 가이드 개정안 공개…장비부터 IT까지 연계.v1.jpg",
+  "image_blob_sha": "91e43d1617b4beee3ec577cf0e65349f48ef6df9",
   "excluded_items": [
     {
       "item": "다른 FAB 지원·정책·계측 자료",
       "reason": "핵심 메시지와 직접 연결되지 않아 미채택. 외부 자료 문장·사진 미사용."
-    },
-    {
-      "item": "대표이미지",
-      "reason": "지재권 침해 요소가 아닌 JPEG 파일 크기 요건 미충족으로 제외"
     }
   ],
   "rewrite_count": 0,
   "image_generation_count": 1,
-  "publication_decision": "PARTIAL — 기사·검증표 적격; 대표이미지 규격 미충족",
+  "publication_decision": "PASS WITH ONE-TIME SIZE EXCEPTION — 기사·이미지·검증표 통합 게재 적격",
   "verification_state": "게재 전 검증. 원격 저장과 실제 공개는 커밋 이후 별도 확인.",
-  "no_legal_guarantee": true
+  "no_legal_guarantee": true,
+  "revision": {
+    "at": "2026-12-28 19:43 KST",
+    "previous_article_blob_sha": "96edf507e92701d89e88b7e1bc7cbae05182fc01",
+    "previous_record_blob_sha": "65d6b4e9ced72d1209d3a6165051b5eadd28ca31",
+    "reason": "사용자의 해당 기사 이미지 게재 요청. 본문·기준 자료 불변, 이미지 관련 고지·검증표만 갱신."
+  }
 }
