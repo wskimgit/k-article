@@ -1,0 +1,127 @@
+{
+  "article_stem": "261228.AutoGen.NIST, 반도체 공장 보안 가이드 개정안 공개…장비부터 IT까지 연계",
+  "checked_at": "2026-12-28 18:56 KST",
+  "instruction_versions": {
+    "article": "v2.8",
+    "image": "v3.0",
+    "ai_disclosure": "v1.3"
+  },
+  "source_reference": "NIST 공개 웹설명; 2026-12-02 개정 초안",
+  "sources": [
+    {
+      "name": "Cybersecurity Framework 2.0 Semiconductor Manufacturing Profile | Second Public Draft",
+      "rights_holder_or_distributor": "NIST (미국 국립표준기술연구소)",
+      "url": "https://csrc.nist.gov/News/2026/csf-2-0-semiconductor-manufacturing-profile",
+      "published_at": "2026-12-02",
+      "checked_at": "2026-12-28 18:56 KST",
+      "use_scope": "초안 공개일·이전 초안·개정 항목·자율적 비규제 성격·의견 기한",
+      "location": "기사 본문의 사실·일정 및 출처",
+      "use_method": "기관 자체 공개 설명에서 사실만 추출, 독자적으로 한국어 작성·해석; 원문·PDF·도표·사진·로고 복제 없음",
+      "rights_basis_url": "https://www.nist.gov/copyrights-disclaimers",
+      "rights_clause": "Use of NIST information — 별도 저작권 표시 없는 웹정보의 배포·복사 허용, 적절한 출처 표시 요청. 개별 제3자 자료는 제외.",
+      "conditions_fulfilled": "기관명, 자료명, 기준일, 원문 및 이용정책 링크 기재; 확인한 공개 웹설명만 이용, 데이터베이스 추출·외부 참조 이미지 없음",
+      "status": "PASS",
+      "reason": "공개 설명의 사실·일정에 대한 이용 근거 확인; 자료 내 별도 권리 표시된 요소 미사용"
+    },
+    {
+      "name": "Cybersecurity Framework Profile for Semiconductor Manufacturing",
+      "rights_holder_or_distributor": "NIST (미국 국립표준기술연구소)",
+      "url": "https://www.nccoe.nist.gov/projects/cybersecurity-framework-profile-semiconductor-manufacturing",
+      "published_at": "2026-12-28 확인(게시일 미표기)",
+      "checked_at": "2026-12-28 18:56 KST",
+      "use_scope": "기업 IT·FAB·장비 및 도구의 세 영역, 제조의 위험, 2027년 실무 회의 일정",
+      "location": "기사 본문의 사실·일정 및 출처",
+      "use_method": "기관 자체 공개 설명에서 사실만 추출, 독자적으로 한국어 작성·해석; 원문·PDF·도표·사진·로고 복제 없음",
+      "rights_basis_url": "https://www.nist.gov/copyrights-disclaimers",
+      "rights_clause": "Use of NIST information — 별도 저작권 표시 없는 웹정보의 배포·복사 허용, 적절한 출처 표시 요청. 개별 제3자 자료는 제외.",
+      "conditions_fulfilled": "기관명, 자료명, 기준일, 원문 및 이용정책 링크 기재; 확인한 공개 웹설명만 이용, 데이터베이스 추출·외부 참조 이미지 없음",
+      "status": "PASS",
+      "reason": "공개 설명의 사실·일정에 대한 이용 근거 확인; 자료 내 별도 권리 표시된 요소 미사용"
+    }
+  ],
+  "facts": [
+    {
+      "fact": "2026-12-02 두 번째 공개 초안, 2025-02 첫 공개 초안, 일반 제조업 프로파일 관계 조정, CSF 표 수정, 중요도표 제거; 비규제·자율적",
+      "source": "https://csrc.nist.gov/News/2026/csf-2-0-semiconductor-manufacturing-profile"
+    },
+    {
+      "fact": "기업 IT, FAB, 장비 및 도구 3영역; 기존 보안체계 보완",
+      "source": "https://www.nccoe.nist.gov/projects/cybersecurity-framework-profile-semiconductor-manufacturing"
+    },
+    {
+      "fact": "2027-01-21 범위, 02-18 용어 및 정합성, 03-18 공급망 실무논의 예정; 공식 의견 마감 03-04",
+      "sources": [
+        "https://csrc.nist.gov/News/2026/csf-2-0-semiconductor-manufacturing-profile",
+        "https://www.nccoe.nist.gov/projects/cybersecurity-framework-profile-semiconductor-manufacturing"
+      ]
+    }
+  ],
+  "message": "NIST의 자율적 FAB 보안 개정 초안은 장비·공정·IT의 운영 위험을 공통 체계에서 다루는 접근이며 법규 또는 도입 실적이 아니다.",
+  "message_links": [
+    {
+      "source": "https://csrc.nist.gov/News/2026/csf-2-0-semiconductor-manufacturing-profile",
+      "claim": "초안의 성격·변경 내용·의견 일정"
+    },
+    {
+      "source": "https://www.nccoe.nist.gov/projects/cybersecurity-framework-profile-semiconductor-manufacturing",
+      "claim": "현장의 세 관리 영역과 후속 논의"
+    }
+  ],
+  "independent_writing_check": "PASS — 원문 번역·재배열 대신 사실 메모 기반의 독립적인 한국어 기사; 현장 사례는 해석으로 구분",
+  "article_style_status": "PASS",
+  "article_copyright_status": "PASS",
+  "image_copyright_status": "PASS (생성 장면 검토 범위; 미게시)",
+  "image": {
+    "generated": true,
+    "generation_count": 1,
+    "external_reference": false,
+    "prompt_summary": "일반적인 반도체 클린룸에서 작업자가 웨이퍼 장비와 제어반을 점검하는 독자적인 산업현장 예시. 상표·실제 업체·계측값 없음.",
+    "output_rights": "OpenAI Terms of Use, Content/Ownership of content; 제3자 권리 보증 아님",
+    "rights_url": "https://openai.com/policies/terms-of-use/",
+    "visual_review": "특정 기존 작품·상표·워터마크·가짜 계측값 확인되지 않음. 생성형 AI 제작 이미지 고지 후처리.",
+    "image_bytes": 29276,
+    "dimensions": "960x540",
+    "jpeg_signature": "FFD8/FFD9",
+    "decode_pass": true,
+    "conversion_attempts": [
+      {
+        "size": "1200x675",
+        "quality": 35,
+        "bytes": 43792
+      },
+      {
+        "size": "1200x675",
+        "quality": 30,
+        "bytes": 39831
+      },
+      {
+        "size": "960x540",
+        "quality": 30,
+        "bytes": 29276
+      }
+    ],
+    "publication_status": "EXCLUDED_TECHNICAL_FORMAT",
+    "reason": "12KB 이내 목표 미충족, 허용된 1차·압축·해상도 fallback 모두 소진. 재생성·우회 저장 금지.",
+    "path": null,
+    "blob_sha": null
+  },
+  "article_path": "261228.AutoGen.NIST, 반도체 공장 보안 가이드 개정안 공개…장비부터 IT까지 연계.txt",
+  "article_blob_sha": "96edf507e92701d89e88b7e1bc7cbae05182fc01",
+  "image_path": null,
+  "image_blob_sha": null,
+  "excluded_items": [
+    {
+      "item": "다른 FAB 지원·정책·계측 자료",
+      "reason": "핵심 메시지와 직접 연결되지 않아 미채택. 외부 자료 문장·사진 미사용."
+    },
+    {
+      "item": "대표이미지",
+      "reason": "지재권 침해 요소가 아닌 JPEG 파일 크기 요건 미충족으로 제외"
+    }
+  ],
+  "rewrite_count": 0,
+  "image_generation_count": 1,
+  "publication_decision": "PARTIAL — 기사·검증표 적격; 대표이미지 규격 미충족",
+  "verification_state": "게재 전 검증. 원격 저장과 실제 공개는 커밋 이후 별도 확인.",
+  "no_legal_guarantee": true
+}
