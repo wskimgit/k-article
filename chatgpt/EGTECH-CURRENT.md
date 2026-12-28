@@ -1,23 +1,23 @@
 # egTEC AutoGen CURRENT
 
-기준일: 2026-11-25
+기준일: 2026-12-28
 상태: CURRENT
 
 ## 현재 적용 지시문
 - 기사 Canonical: `chatgpt/K-ARTICLE-RULES.md`
-- 기사 Frozen Snapshot: `chatgpt/K-ARTICLE-RULES-v2.7.md`
+- 기사 Frozen Snapshot: `chatgpt/K-ARTICLE-RULES-v2.8.md`
 - 대표이미지 Canonical: `chatgpt/K-ARTICLE-IMAGE-RULES.md`
-- 대표이미지 Frozen Snapshot: `chatgpt/K-ARTICLE-IMAGE-RULES-v2.9.md`
+- 대표이미지 Frozen Snapshot: `chatgpt/K-ARTICLE-IMAGE-RULES-v3.0.md`
 - AI 고지 Canonical: `chatgpt/K-ARTICLE-RULES-AI-DISCLOSURE.md`
-- AI 고지 Frozen Snapshot: `chatgpt/K-ARTICLE-RULES-AI-DISCLOSURE-v1.2.md`
+- AI 고지 Frozen Snapshot: `chatgpt/K-ARTICLE-RULES-AI-DISCLOSURE-v1.3.md`
 
 ## 현재 버전
-- 기사: **v2.7 FROZEN**
-- 대표이미지: **v2.9 FROZEN**
-- AI 고지: **v1.2 FROZEN**
+- 기사: **v2.8 FROZEN**
+- 대표이미지: **v3.0 FROZEN**
+- AI 고지: **v1.3 FROZEN**
 
 ## 개정 근거와 유지할 기본
-실제 읽어 확인한 `KNEWS_Instructions_v2.7.txt`(2026-11-14 개정, Library version 15)의 §2.2·§3~§6에서 기사 작성·메시지 연결·지재권 처리 방식을 참고했다.
+실제 읽어 확인한 `KNEWS_Instructions_v2.7.txt`(2026-11-14 개정, Library version 15)의 §2.2·§3~§7에서 기사 작성·메시지 연결·지재권 처리 방식을 참고했다.
 
 EGTECH는 세계 반도체 FAB 운영·장비·Utility·유지보수·AI·자동화·MRO·공급망 기술기사라는 기본을 유지한다. 기존 조사 지역·최근 7일→30일→3개월, 기사 1편·본문 약 1,300~1,700자, 대표 산업현장 사진형 1장·16:9, `YYMMDD.AutoGen.기사제목.txt`와 버전 JPEG, `wskimgit/k-article` main 루트·egtech.php/NAS 연동·기존 전송 규격을 따른다. KNEWS의 시장 기사 항목·기자명·비실사 삽화·기록 경로·`.knews.` 식별자로 바꾸지 않는다.
 
@@ -32,7 +32,7 @@ EGTECH는 세계 반도체 FAB 운영·장비·Utility·유지보수·AI·자동
 6. 자료 기준 KST 시각과 AI 고지를 표시하고 기사 맨 아래에 **참고자료 → 지재권 확인**을 순서대로 넣는다. 실제 사용한 연결성 검증 PASS 출처와 이번 이용 근거·범위·조건 이행·이미지 자체 제작 여부를 표시한다. 법적 무침해를 보증하지 않는다.
 7. 사용 전 권리 불명확 후보는 제외한다. 제작 중인 기사나 이미지에서 침해 요소가 확인되면 **두 초안을 모두 폐기하고 원자료부터 다시 검증해 기사와 이미지를 함께 새로 작성**한다. 부분 삭제·이미지 단독 교체·기사만 게시로 우회하지 않는다.
 8. 전면 재작성은 1회이며 기존 조사 보완·확장 합계 1회·이미지 생성 총 2회·일반 편집 수정/재검증 1회 한도를 초기화하지 않는다. 잔여 한도가 없거나 재작성본도 침해 요소·핵심 근거 부족·사실 모순이 남으면 폐기본을 제외하고 HOLD한다. 일반 비침해 이미지·저장·연동 실패의 PARTIAL과 구분한다.
-9. 기존 `chatgpt/copyright-checks/YYMMDD.<식별자>.json`에 사실·권리 근거·메시지 연결·독자 작성·최종 검토·제외 및 재작성 횟수를 기사 stem과 연결해 기록한다. 실제 저장과 NAS 공개 확인은 구분하여 확인한 단계만 완료라고 보고한다.
+9. 기존 `chatgpt/copyright-checks/YYMMDD.<식별자>.json`에 사실·권리 근거·메시지 연결·독자 작성·최종 검토·제외 및 재작성 횟수를 기사 stem과 TXT·JPEG 경로 및 내용 SHA를 연결해 기록한다. 기사·이미지·검증표를 같은 GitHub 커밋에 반영하고 원격 각 파일을 1회 검증한다. 이후 실제 NAS 공개 목록·기사 화면 일치까지 확인한 경우에만 게시 COMPLETE로 처리한다. 저장만 성공하거나 공개 미확인인 경우 PARTIAL로 구분한다. 정상적인 연동 지연이 확인된 경우에만 공개 확인을 1회 추가하고 종료한다.
 10. 기존 이미지 동일 SHA도 최종 검증을 면제하지 않는다. 전면 재작성에서 폐기한 이미지와 기사 내용은 재사용하지 않는다. 저장 오류는 적합한 기존 바이너리로 한정 재시도한다.
 
 ## 유지되는 이미지 전송 규칙 — GITHUB-SAFE IMAGE PROFILE
@@ -44,10 +44,10 @@ EGTECH는 세계 반도체 FAB 운영·장비·Utility·유지보수·AI·자동
 6. 품질값 반복 탐색 및 다중 `q*.jpg` 시험파일 생성 금지
 7. GitHub 저장 전 SOI `FF D8` + EOI `FF D9` + 실제 decode + 해상도 확인
 8. GitHub 저장 후 원격 바이트 길이 = 로컬 바이트 길이 확인
-9. 원격에서도 SOI + EOI + 해상도를 확인해야 COMPLETE
+9. 원격에서도 SOI + EOI + 해상도를 확인해야 이미지 저장 검증 PASS(게재 COMPLETE와 구분)
 10. SOI만 맞는 잘린 JPEG는 PASS 금지
 11. 저장 실패를 이유로 이미지 재생성 금지
-12. 성공 후 원격 확인 1회만 수행하고 즉시 종료
+12. 성공 후 이미지 원격 확인 1회로 종료하고 기사·검증표 및 실제 공개 확인을 수행
 
 ## HARD STOP
 - 조사 보완·확장 합계 1회 후에도 핵심 근거·권리 근거 부족
@@ -56,11 +56,12 @@ EGTECH는 세계 반도체 FAB 운영·장비·Utility·유지보수·AI·자동
 - 일반 편집 수정·재검증 1회 후에도 오류가 남음
 - 안전 JPEG 변환 기본 1회 + 압축 조정 1회 + 해상도 fallback 1회 후에도 바이너리 요건 미충족
 - GitHub 저장 충돌 재시도 최대 1회
-- 동일 SHA의 정상 재사용 확인 또는 원격 완전성 검증 성공 즉시 종료
+- 동일 SHA의 정상 재사용 확인 또는 이미지 원격 완전성 검증 성공 시 해당 이미지 단계 종료; 통합 저장·공개 확인 계속
+- 실제 공개 검증 성공 또는 허용 확인 횟수 소진 시 전체 실행 종료
 - 우회 저장 경로 탐색 금지
 
 ## 관리 원칙
 Canonical과 같은 내용의 새 Frozen Snapshot을 보존하고 CURRENT를 함께 갱신한다. 과거 Frozen Snapshot은 수정하지 않는다. 서로 다른 CURRENT를 만들지 않고 저장 후 각 변경 파일을 1회 재조회하여 원문·버전·해시 일치를 확인한 뒤 종료한다.
 
 ## 현재 기준 한줄
-**EGTECH의 FAB 기술기사 기본을 유지하며, KNEWS의 메시지 우선·자료 연결성·일반 기사체·지재권 검증과 기사·이미지 전면 재작성 방식을 기존 한도 안에서 적용한다.**
+**EGTECH의 FAB 기술기사 기본을 유지하고 지재권 검증 및 전면 재작성 기준을 적용한다. 검증된 기사·대표이미지·검증표의 동일 커밋 저장과 실제 공개 확인으로 게재 완료를 확정한다.**

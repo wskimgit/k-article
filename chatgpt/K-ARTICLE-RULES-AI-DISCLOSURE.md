@@ -1,10 +1,10 @@
-# K-ARTICLE 생성형 AI 작성·제작 고지 v1.2 — FROZEN
+# K-ARTICLE 생성형 AI 작성·제작 고지 v1.3 — FROZEN
 
-기준일: 2026-11-25
-상태: FROZEN / 기사 규칙 v2.7·이미지 규칙 v2.9에 대한 필수 고지
+기준일: 2026-12-28
+상태: FROZEN / 기사 규칙 v2.8·이미지 규칙 v3.0에 대한 필수 고지
 
 ## 0. 적용 원칙
-KNEWS v2.7의 말미 표기와 확인 범위 공개 방식을 EGTECH에 맞춰 적용한다. 기사 규칙 `chatgpt/K-ARTICLE-RULES.md` v2.7 §5.1·§6.1·§6.2·§8~§9와 이미지 규칙 v2.9를 함께 따른다.
+KNEWS v2.7의 말미 표기와 확인 범위 공개 방식을 EGTECH에 맞춰 적용한다. 기사 규칙 `chatgpt/K-ARTICLE-RULES.md` v2.8 §5.1·§6.1·§6.2·§8~§11·§15와 이미지 규칙 v3.0을 함께 따른다.
 
 고지나 출처 링크는 재사용 허락·실제 권리 검증을 대신하지 않는다. 정당한 원자료의 사실과 이용 근거를 확인한 PASS 자료만 사용한다. EXCLUDE/UNCLEAR 자료와 그에 의존한 내용·계산·해석·이미지 입력은 제외한다. 제작 중 침해 요소가 확인되면 기사·이미지를 함께 새로 만들고, 기존 전체 한도를 넘거나 재작성본도 실패하면 HOLD로 종료한다.
 
@@ -37,10 +37,11 @@ KNEWS v2.7의 말미 표기와 확인 범위 공개 방식을 EGTECH에 맞춰 �
 - EXCLUDE/UNCLEAR 자료와 의존 내용이 제거되고 문장·구성·계산·사업 및 투자 해석을 독자적으로 작성했는가
 - 일반 기사체·자료 기준 시각·기사/이미지 AI 고지·말미 참고자료와 지재권 확인이 있는가
 - 침해 요소 발견 시 두 초안을 폐기하고 한도 안에서 전면 재작성했는가
-- 실제 수행한 저장·공개 확인 단계만 완료라고 보고하는가
+- 기사·이미지·검증 JSON이 동일 커밋에 연결되고 원격 완전성이 확인됐는가
+- 실제 공개 목록 및 기사 화면의 본문·이미지·필수 고지가 저장 결과와 일치하는가(게재 요청의 COMPLETE 조건; 미확인은 PARTIAL)
 
 일반 편집 수정 1회·재검증 1회, 전면 재작성 1회와 전체 이미지 생성 최대 2회의 한도를 초기화하지 않는다. 미충족 결과를 ERRC PASS 또는 COMPLETE로 보고하지 않는다.
 
 ## 4. 버전 관리
-현재 Canonical은 `chatgpt/K-ARTICLE-RULES-AI-DISCLOSURE.md`, 동일 내용의 Frozen Snapshot은 `chatgpt/K-ARTICLE-RULES-AI-DISCLOSURE-v1.2.md`다.
+현재 Canonical은 `chatgpt/K-ARTICLE-RULES-AI-DISCLOSURE.md`, 동일 내용의 Frozen Snapshot은 `chatgpt/K-ARTICLE-RULES-AI-DISCLOSURE-v1.3.md`다.
 종전 Frozen Snapshot들은 변경하지 않고 현재 적용 버전은 `chatgpt/EGTECH-CURRENT.md`로 확인한다.
