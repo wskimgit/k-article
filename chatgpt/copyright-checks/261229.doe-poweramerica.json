@@ -118,11 +118,12 @@
   "publication_decision": "PASS_TO_PUBLISH",
   "article_txt": {
     "path": "261229.AutoGen.미 에너지부, SiC·GaN 전력반도체 24개 과제 지원…소재에서 제조 인력까지.txt",
-    "blob_sha": "70ce6aaa98adf9c88176ebd4e4351e42554b56ff"
+    "blob_sha": "3f546100f7e8840680531639015783c1039bbb83"
   },
   "representative_image": {
     "path": "261229.AutoGen.미 에너지부, SiC·GaN 전력반도체 24개 과제 지원…소재에서 제조 인력까지.v1.jpg",
     "blob_sha": "7d50f08b571c1222d7c5c1bcb34c3c870d19ba41"
   },
-  "final_review": "사실, 메시지 연결성, 독자 작성, AI 고지, 권리 출처, JPEG 로컬 완전성 PASS; 공개 게재는 커밋 및 실제 NAS 조회로 별도 확정."
+  "final_review": "사실, 메시지 연결성, 독자 작성, AI 고지, 권리 출처, JPEG 로컬 완전성 PASS; 공개 게재는 커밋 및 실제 NAS 조회로 별도 확정.",
+  "editorial_correction": "공개 화면에서 권리 정책 URL에 괄호 뒤 문자가 붙는 자동 링크 파싱 문제를 확인하여 URL을 공백으로 분리. 사실·기사 본문 및 이미지 변경 없음. 일반 편집 수정 1회 사용."
 }

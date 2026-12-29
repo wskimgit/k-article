@@ -18,4 +18,4 @@ SiC와 GaN은 전력의 변환과 제어에 쓰이는 반도체 소재다. 일�
 
 참고자료 — 미국 에너지부(DOE), 2026년 12월 3일 PowerAmerica 24개 과제 지원 발표: https://www.energy.gov/cmei/articles/does-office-critical-minerals-and-energy-innovation-and-industry-partners-launch-208
 
-지재권 확인 — DOE 웹 이용정책(https://www.energy.gov/web-policies)의 정부 정보 퍼블릭 도메인 재사용 기준에 따라 공식 발표의 확인된 사실만 독자적으로 작성했으며 출처를 명시했다. 외부 사진·인용문·로고·제3자 자료는 재사용하지 않았다. 대표사진은 외부 참조 없이 생성형 AI로 자체 제작한 가상의 웨이퍼 제조환경 예시이며 실제 지원 과제 현장 사진이 아니다. 이미지 이용 근거: https://openai.com/policies/terms-of-use/ . 확인한 사용 범위에서 침해 요소가 발견되지 않았다.
+지재권 확인 — DOE 웹 이용정책의 정부 정보 퍼블릭 도메인 재사용 기준에 따라 공식 발표의 확인된 사실만 독자적으로 작성했으며 출처를 명시했다. 이용정책: https://www.energy.gov/web-policies . 외부 사진·인용문·로고·제3자 자료는 재사용하지 않았다. 대표사진은 외부 참조 없이 생성형 AI로 자체 제작한 가상의 웨이퍼 제조환경 예시이며 실제 지원 과제 현장 사진이 아니다. 이미지 이용 근거: https://openai.com/policies/terms-of-use/ . 확인한 사용 범위에서 침해 요소가 발견되지 않았다.
