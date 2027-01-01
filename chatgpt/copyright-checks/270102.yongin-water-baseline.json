@@ -7,7 +7,7 @@
     "ai_disclosure": "v1.3"
   },
   "article_path": "270102.AutoGen.용인 반도체 팹, 가동 전 수질 기준선 마련…유틸리티 관리의 범위를 넓힌다.txt",
-  "article_blob_sha": "601ba6aff78625493ca50cebc8aea7ec0b93fc24",
+  "article_blob_sha": "dc12e2a6aa4610316baeb5d59acea36c13a1122c",
   "image_path": null,
   "image_blob_sha": null,
   "image_preparation": {
@@ -106,5 +106,6 @@
   ],
   "rewrite_count": 0,
   "image_generation_count": 1,
-  "publication_decision": "PARTIAL: text and verification record only; no JPEG because fixed transfer limit not met; actual NAS publication pending verification"
+  "publication_decision": "PARTIAL: text and verification record only; no JPEG because fixed transfer limit not met; actual NAS publication pending verification",
+  "editorial_correction": "2027-01-02: after public rendering, separate policy URL from surrounding parentheses to avoid hyperlink punctuation swallowing; content unchanged otherwise."
 }
