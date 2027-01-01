@@ -1,0 +1,110 @@
+{
+  "article_stem": "270102.AutoGen.용인 반도체 팹, 가동 전 수질 기준선 마련…유틸리티 관리의 범위를 넓힌다",
+  "checked_at": "2027-01-02T08:14:00+09:00",
+  "rules": {
+    "article": "v2.8",
+    "image": "v3.0",
+    "ai_disclosure": "v1.3"
+  },
+  "article_path": "270102.AutoGen.용인 반도체 팹, 가동 전 수질 기준선 마련…유틸리티 관리의 범위를 넓힌다.txt",
+  "article_blob_sha": "601ba6aff78625493ca50cebc8aea7ec0b93fc24",
+  "image_path": null,
+  "image_blob_sha": null,
+  "image_preparation": {
+    "status": "PARTIAL",
+    "reason": "Size over 12000 bytes after one base conversion, one compression adjustment, one resolution fallback. Not published.",
+    "attempts": [
+      {
+        "size": [
+          1200,
+          675
+        ],
+        "quality": 35,
+        "bytes": 21258
+      },
+      {
+        "size": [
+          1200,
+          675
+        ],
+        "quality": 30,
+        "bytes": 19585
+      },
+      {
+        "size": [
+          960,
+          540
+        ],
+        "quality": 30,
+        "bytes": 14250
+      }
+    ],
+    "local_candidate_sha": "ea50da9bc894e1f2c4306f88b61ebeedc58709ec",
+    "validation": "JPEG SOI/EOI, decode and dimensions confirmed; size FAIL",
+    "source_image": "ImageGen original, no external inputs; no actual site/brand asserted",
+    "output_terms": "https://openai.com/policies/terms-of-use/ (Ownership of content; subject to legal limitations)",
+    "disclosure": "생성형 AI 제작 이미지 (post-processing)",
+    "copyright_review": "No visible logos or known third-party representations; no source image; not a legal guarantee."
+  },
+  "source_reference": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72378",
+  "sources": [
+    {
+      "title": "경기도, 용인 반도체클러스터 시험운전 맞춰 합동점검. 상시 환경관리체계 구축",
+      "publisher": "경기도 물환경연구부",
+      "published": "2026-12-24 13:58 KST",
+      "checked_at": "2027-01-02",
+      "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72378",
+      "usage": "Official announcement factual details only; independent paraphrase, no quotations or original images/attachments, no database extraction",
+      "rights_basis": "Article explicitly states KOGL Type 1; Gyeonggi-do copyright policy permits commercial use and modification with attribution",
+      "rights_url": "https://www.gg.go.kr/contents/contents.do?ciIdx=1066&menuId=2772",
+      "license": "https://www.kogl.or.kr/info/licenseType1.do",
+      "conditions": "Publisher, year and source URL attributed; independent text; no third party materials",
+      "status": "PASS"
+    }
+  ],
+  "facts": [
+    {
+      "fact": "2026-12-23 joint field inspection, announced on 12-24",
+      "source": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72378"
+    },
+    {
+      "fact": "12-19 began raw water discharge for pipe safety/operation tests, not manufacturing effluent",
+      "source": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72378"
+    },
+    {
+      "fact": "Manufacturing slated for March 2027, not completed production",
+      "source": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72378"
+    },
+    {
+      "fact": "Four offices and three Han stream sampling locations; water level check",
+      "source": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72378"
+    },
+    {
+      "fact": "Baseline used for comparison and ongoing shared response planned; no reported instrument purchase or specific measurement values",
+      "source": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72378"
+    }
+  ],
+  "message": "시운전 단계에 주변 수질의 비교 기준을 확보해 FAB 유틸리티 운영관리를 지역 환경과 연결한다.",
+  "message_links": [
+    {
+      "source": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72378",
+      "claim": "실제 시험운전과 환경 사전조사의 구분, 가동 후 비교와 대응 계획"
+    },
+    {
+      "source": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72378",
+      "claim": "계측 정확도·시계열 비교·운전 이력에 대한 제안은 독자적 운영 해석이며 확정 계약이나 배치 사실 아님"
+    }
+  ],
+  "independent_writing_check": "PASS: new title, paragraph ordering, facts independently restated, no press-release quotation",
+  "article_style_status": "PASS, body 1491 Korean characters, conventional news tone",
+  "article_copyright_status": "PASS for factual text and attribution only",
+  "image_copyright_status": "not published; file-size failure, not a rights failure",
+  "excluded_items": [
+    "Secondary press/search results used only to locate government announcement; no facts carried forward without original page confirmation",
+    "Other regions' announcements not included (different topics)",
+    "External photos, attachment text and direct quotes not used"
+  ],
+  "rewrite_count": 0,
+  "image_generation_count": 1,
+  "publication_decision": "PARTIAL: text and verification record only; no JPEG because fixed transfer limit not met; actual NAS publication pending verification"
+}
