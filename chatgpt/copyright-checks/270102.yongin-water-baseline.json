@@ -7,12 +7,12 @@
     "ai_disclosure": "v1.3"
   },
   "article_path": "270102.AutoGen.용인 반도체 팹, 가동 전 수질 기준선 마련…유틸리티 관리의 범위를 넓힌다.txt",
-  "article_blob_sha": "dc12e2a6aa4610316baeb5d59acea36c13a1122c",
-  "image_path": null,
-  "image_blob_sha": null,
+  "article_blob_sha": "7443c44845f10857d5b5dfc5da7d0380ad6e22b5",
+  "image_path": "270102.AutoGen.용인 반도체 팹, 가동 전 수질 기준선 마련…유틸리티 관리의 범위를 넓힌다.v1.jpg",
+  "image_blob_sha": "ea50da9bc894e1f2c4306f88b61ebeedc58709ec",
   "image_preparation": {
-    "status": "PARTIAL",
-    "reason": "Size over 12000 bytes after one base conversion, one compression adjustment, one resolution fallback. Not published.",
+    "status": "PASS with user-authorized one-article size exception",
+    "reason": "2027-01-02 08:17 KST: user explicitly requested applying the disclosed 14.25KB picture. This exception is only for this article; general 12KB rule unchanged.",
     "attempts": [
       {
         "size": [
@@ -40,7 +40,7 @@
       }
     ],
     "local_candidate_sha": "ea50da9bc894e1f2c4306f88b61ebeedc58709ec",
-    "validation": "JPEG SOI/EOI, decode and dimensions confirmed; size FAIL",
+    "validation": "JPEG SOI/EOI, decode, 960×540 and disclosure visually confirmed, 14,250 bytes.",
     "source_image": "ImageGen original, no external inputs; no actual site/brand asserted",
     "output_terms": "https://openai.com/policies/terms-of-use/ (Ownership of content; subject to legal limitations)",
     "disclosure": "생성형 AI 제작 이미지 (post-processing)",
@@ -98,7 +98,7 @@
   "independent_writing_check": "PASS: new title, paragraph ordering, facts independently restated, no press-release quotation",
   "article_style_status": "PASS, body 1491 Korean characters, conventional news tone",
   "article_copyright_status": "PASS for factual text and attribution only",
-  "image_copyright_status": "not published; file-size failure, not a rights failure",
+  "image_copyright_status": "PASS: original generated image, no reference inputs or visible third-party rights elements, tool output rights terms checked. No guarantee.",
   "excluded_items": [
     "Secondary press/search results used only to locate government announcement; no facts carried forward without original page confirmation",
     "Other regions' announcements not included (different topics)",
@@ -106,6 +106,6 @@
   ],
   "rewrite_count": 0,
   "image_generation_count": 1,
-  "publication_decision": "PARTIAL: text and verification record only; no JPEG because fixed transfer limit not met; actual NAS publication pending verification",
-  "editorial_correction": "2027-01-02: after public rendering, separate policy URL from surrounding parentheses to avoid hyperlink punctuation swallowing; content unchanged otherwise."
+  "publication_decision": "Eligible with user-authorized one-article JPEG size exception; public verification pending",
+  "editorial_correction": "2027-01-02: after public rendering, separate policy URL from surrounding parentheses to avoid hyperlink punctuation swallowing; content unchanged otherwise.; 08:18 KST representative image added on user request."
 }
